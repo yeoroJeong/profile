@@ -307,3 +307,132 @@ body {
     transform: translateY(-2px);
     box-shadow: 0 10px 20px rgba(2, 132, 199, 0.2);
 }
+/* ========================================
+   About Page
+======================================== */
+
+.about-hero {
+    background:
+        radial-gradient(
+            circle at 15% 25%,
+            rgba(255, 255, 255, 0.95) 0,
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 85% 70%,
+            rgba(56, 189, 248, 0.2) 0,
+            transparent 28%
+        ),
+        linear-gradient(
+            135deg,
+            #f0f9ff 0%,
+            #dbeafe 100%
+        );
+}
+
+.about-decoration {
+    position: absolute;
+    border-radius: 9999px;
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+.about-decoration-left {
+    top: 3rem;
+    left: -5rem;
+    width: 16rem;
+    height: 16rem;
+}
+
+.about-decoration-right {
+    right: -6rem;
+    bottom: -5rem;
+    width: 20rem;
+    height: 20rem;
+}
+
+.about-keyword {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 0.5rem 0.9rem;
+
+    border: 1px solid #bae6fd;
+    border-radius: 9999px;
+
+    color: #0369a1;
+    background-color: white;
+
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.about-title-line {
+    display: block;
+
+    width: 3rem;
+    height: 4px;
+
+    margin: 1rem auto 0;
+
+    border-radius: 9999px;
+    background-color: #38bdf8;
+}
+
+.about-step-card {
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.about-step-card:hover {
+    transform: translateY(-8px);
+
+    border-color: #bae6fd;
+
+    box-shadow:
+        0 20px 40px rgba(2, 132, 199, 0.08);
+}
+
+.about-learning-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+
+    padding: 1.4rem;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 1.25rem;
+
+    background-color: #f8fafc;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        background-color 0.3s ease;
+}
+
+.about-learning-card:hover {
+    transform: translateY(-4px);
+    border-color: #7dd3fc;
+    background-color: #f0f9ff;
+}
+
+.about-goal-section {
+    background:
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(255, 255, 255, 0.13) 0,
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 85% 75%,
+            rgba(255, 255, 255, 0.1) 0,
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #0284c7 0%,
+            #2563eb 100%
+        );
+}

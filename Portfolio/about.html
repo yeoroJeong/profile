@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>About | 정현수 포트폴리오</title>
+
+    <!-- 공통 CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="antialiased">
+
+    <!-- navigation.html이 들어갈 위치 -->
+    <div id="navigation-container"></div>
+
+    <main>
+        <!-- About 상단 소개 -->
+        <section class="about-hero relative overflow-hidden px-4 py-24 md:py-32">
+
+            <!-- 배경 장식 -->
+            <div
+                class="about-decoration about-decoration-left"
+                aria-hidden="true"
+            ></div>
+
+            <div
+                class="about-decoration about-decoration-right"
+                aria-hidden="true"
+            ></div>
+
+            <div
+                class="fade-in relative z-10 mx-auto max-w-5xl text-center"
+            >
+                <p
+                    class="mb-4 font-semibold tracking-[0.25em] text-sky-600"
+                >
+                    ABOUT ME
+                </p>
+
+                <h1
+                    class="mb-6 text-4xl font-bold tracking-tight text-slate-800 md:text-6xl"
+                >
+                    저를 소개합니다
+                </h1>
+
+                <p
+                    class="mx-auto max-w-3xl text-lg leading-8 text-slate-600 md:text-xl"
+                >
+                    사용자에게 보이는 화면을 만드는 경험에서 시작해,
+                    데이터의 저장과 처리까지 이해하는 개발자로
+                    성장하고 있습니다.
+                </p>
+            </div>
+        </section>
+
+        <!-- 프로필 소개 -->
+        <section class="bg-white px-4 py-24">
+            <div
+                class="mx-auto grid max-w-6xl items-center gap-14 md:grid-cols-2"
+            >
+                <!-- 프로필 카드 -->
+                <article
+                    class="fade-in rounded-3xl border border-sky-100 bg-sky-50 p-8 shadow-sm md:p-10"
+                >
+                    <div class="mb-8 flex items-center gap-5">
+                        <div
+                            class="h-24 w-24 shrink-0 overflow-hidden rounded-3xl bg-white p-1 shadow-md"
+                        >
+                            <img
+                                src="my_profile.png"
+                                alt="정현수 프로필 이미지"
+                                class="h-full w-full rounded-3xl object-cover"
+                                onerror="
+                                    this.style.display='none';
+                                    this.nextElementSibling.style.display='flex';
+                                "
+                            >
+
+                            <div
+                                class="hidden h-full w-full items-center justify-center rounded-3xl bg-gradient-to-br from-sky-300 to-blue-500 text-2xl font-bold text-white"
+                            >
+                                JHS
+                            </div>
+                        </div>
+
+                        <div>
+                            <h2
+                                class="mb-1 text-2xl font-bold text-slate-800"
+                            >
+                                정현수
+                            </h2>
+
+                            <p class="text-sky-600">
+                                SSAFY 16기 데이터 트랙
+                            </p>
+                        </div>
+                    </div>
+
+                    <dl class="space-y-5 text-slate-600">
+                        <div class="flex gap-4">
+                            <dt
+                                class="w-24 shrink-0 font-semibold text-sky-700"
+                            >
+                                전공
+                            </dt>
+
+                            <dd>컴퓨터공학</dd>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <dt
+                                class="w-24 shrink-0 font-semibold text-sky-700"
+                            >
+                                경험
+                            </dt>
+
+                            <dd>Android 애플리케이션, Unity 프로젝트</dd>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <dt
+                                class="w-24 shrink-0 font-semibold text-sky-700"
+                            >
+                                관심 분야
+                            </dt>
+
+                            <dd>백엔드, 데이터, 모바일 서비스</dd>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <dt
+                                class="w-24 shrink-0 font-semibold text-sky-700"
+                            >
+                                목표
+                            </dt>
+
+                            <dd>서비스 전체 흐름을 이해하는 개발자</dd>
+                        </div>
+                    </dl>
+
+                    <div class="mt-8 flex flex-wrap gap-3">
+                        <span class="about-keyword">Android</span>
+                        <span class="about-keyword">Kotlin</span>
+                        <span class="about-keyword">Python</span>
+                        <span class="about-keyword">Java</span>
+                        <span class="about-keyword">C++</span>
+                        <span class="about-keyword">MySQL</span>
+                        <span class="about-keyword">Git</span>
+                    </div>
+                </article>
+
+                <!-- 자기소개 -->
+                <article class="fade-in">
+                    <p
+                        class="mb-3 font-semibold tracking-widest text-sky-500"
+                    >
+                        MY STORY
+                    </p>
+
+                    <h2
+                        class="mb-8 text-3xl font-bold leading-snug text-slate-800 md:text-4xl"
+                    >
+                        화면을 구현하는 것에서<br>
+                        데이터의 흐름을 이해하는 것으로
+                    </h2>
+
+                    <div
+                        class="space-y-6 text-base leading-8 text-slate-600 md:text-lg"
+                    >
+                        <p>
+                            대학에서 안드로이드 애플리케이션과 Unity
+                            프로젝트를 수행하며 사용자가 직접 마주하는
+                            화면과 기능을 구현했습니다.
+                        </p>
+
+                        <p>
+                            프로젝트를 반복할수록 서비스의 완성도는
+                            화면뿐만 아니라 데이터를 어떻게 저장하고,
+                            처리하고, 활용하는지에 따라 달라진다는 것을
+                            느꼈습니다.
+                        </p>
+
+                        <p>
+                            독학으로 개발을 익히며 부족했던 기본기를
+                            보완하고, 데이터와 백엔드 분야를 체계적으로
+                            학습하기 위해 SSAFY 데이터 트랙에
+                            참여했습니다.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 성장 과정 -->
+        <section class="bg-slate-50 px-4 py-24">
+            <div class="mx-auto max-w-6xl">
+                <div class="fade-in mb-14 text-center">
+                    <p
+                        class="mb-3 font-semibold tracking-widest text-sky-500"
+                    >
+                        GROWTH JOURNEY
+                    </p>
+
+                    <h2
+                        class="text-3xl font-bold text-slate-800 md:text-5xl"
+                    >
+                        지금까지의 성장 과정
+                    </h2>
+
+                    <span class="about-title-line"></span>
+                </div>
+
+                <div class="grid gap-7 md:grid-cols-3">
+                    <!-- 1 -->
+                    <article
+                        class="about-step-card fade-in rounded-3xl border border-slate-100 bg-white p-8"
+                    >
+                        <div
+                            class="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-sky-100 text-2xl"
+                        >
+                            📱
+                        </div>
+
+                        <p class="mb-2 text-sm font-bold text-sky-500">
+                            STEP 01
+                        </p>
+
+                        <h3
+                            class="mb-4 text-xl font-bold text-slate-800"
+                        >
+                            모바일 개발 경험
+                        </h3>
+
+                        <p class="leading-7 text-slate-600">
+                            Android 프로젝트를 통해 화면 구성,
+                            사용자 입력 처리, 목록 관리와 서버 통신을
+                            경험했습니다.
+                        </p>
+                    </article>
+
+                    <!-- 2 -->
+                    <article
+                        class="about-step-card fade-in rounded-3xl border border-slate-100 bg-white p-8"
+                    >
+                        <div
+                            class="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-purple-100 text-2xl"
+                        >
+                            🎮
+                        </div>
+
+                        <p class="mb-2 text-sm font-bold text-purple-500">
+                            STEP 02
+                        </p>
+
+                        <h3
+                            class="mb-4 text-xl font-bold text-slate-800"
+                        >
+                            프로젝트와 협업
+                        </h3>
+
+                        <p class="leading-7 text-slate-600">
+                            Unity 캡스톤 프로젝트에서 게임 로직을
+                            구현하고, 팀원들과 결과물을 완성하는 협업을
+                            경험했습니다.
+                        </p>
+                    </article>
+
+                    <!-- 3 -->
+                    <article
+                        class="about-step-card fade-in rounded-3xl border border-slate-100 bg-white p-8"
+                    >
+                        <div
+                            class="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-emerald-100 text-2xl"
+                        >
+                            📊
+                        </div>
+
+                        <p class="mb-2 text-sm font-bold text-emerald-500">
+                            STEP 03
+                        </p>
+
+                        <h3
+                            class="mb-4 text-xl font-bold text-slate-800"
+                        >
+                            데이터와 백엔드 학습
+                        </h3>
+
+                        <p class="leading-7 text-slate-600">
+                            SSAFY에서 알고리즘, 데이터베이스, Git,
+                            Python과 Java를 학습하며 기본기를
+                            쌓고 있습니다.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 현재 학습 중인 내용 -->
+        <section class="bg-white px-4 py-24">
+            <div
+                class="mx-auto grid max-w-6xl gap-12 md:grid-cols-[1fr_1.2fr]"
+            >
+                <div class="fade-in">
+                    <p
+                        class="mb-3 font-semibold tracking-widest text-sky-500"
+                    >
+                        NOW LEARNING
+                    </p>
+
+                    <h2
+                        class="mb-6 text-3xl font-bold leading-snug text-slate-800 md:text-4xl"
+                    >
+                        현재 배우고 있는 것들
+                    </h2>
+
+                    <p class="leading-8 text-slate-600">
+                        단순히 문법을 외우는 데 그치지 않고,
+                        직접 문제를 해결하고 기록하면서 개발의
+                        기초 체력을 쌓고 있습니다.
+                    </p>
+                </div>
+
+                <div class="fade-in grid gap-4 sm:grid-cols-2">
+                    <div class="about-learning-card">
+                        <span class="text-2xl">🧩</span>
+
+                        <div>
+                            <h3 class="font-bold text-slate-800">
+                                알고리즘
+                            </h3>
+
+                            <p class="mt-1 text-sm text-slate-500">
+                                구현, DFS/BFS, 배열과 자료구조
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="about-learning-card">
+                        <span class="text-2xl">🗄️</span>
+
+                        <div>
+                            <h3 class="font-bold text-slate-800">
+                                데이터베이스
+                            </h3>
+
+                            <p class="mt-1 text-sm text-slate-500">
+                                SQL, 테이블 설계, JOIN, INDEX, VIEW
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="about-learning-card">
+                        <span class="text-2xl">🌿</span>
+
+                        <div>
+                            <h3 class="font-bold text-slate-800">
+                                Git
+                            </h3>
+
+                            <p class="mt-1 text-sm text-slate-500">
+                                버전 관리와 협업 흐름
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="about-learning-card">
+                        <span class="text-2xl">💻</span>
+
+                        <div>
+                            <h3 class="font-bold text-slate-800">
+                                프로그래밍
+                            </h3>
+
+                            <p class="mt-1 text-sm text-slate-500">
+                                Python, Java, C++
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 목표 -->
+        <section
+            class="about-goal-section px-4 py-24 text-white"
+        >
+            <div class="fade-in mx-auto max-w-4xl text-center">
+                <p
+                    class="mb-4 font-semibold tracking-[0.25em] text-sky-100"
+                >
+                    MY GOAL
+                </p>
+
+                <h2
+                    class="mb-7 text-3xl font-bold leading-tight md:text-5xl"
+                >
+                    사용자와 데이터를 연결하는<br>
+                    개발자가 되겠습니다
+                </h2>
+
+                <p
+                    class="mx-auto mb-10 max-w-2xl text-lg leading-8 text-sky-100"
+                >
+                    프론트엔드 경험에서 얻은 사용자 관점과
+                    데이터·백엔드 역량을 결합하여 서비스의
+                    전체 흐름을 이해하고 책임질 수 있는 개발자로
+                    성장하겠습니다.
+                </p>
+
+                <div
+                    class="flex flex-col justify-center gap-4 sm:flex-row"
+                >
+                    <a
+                        href="strengths.html"
+                        class="rounded-full bg-white px-8 py-4 font-semibold text-sky-700 transition hover:-translate-y-1 hover:shadow-xl"
+                    >
+                        저의 강점 보기
+                    </a>
+
+                    <a
+                        href="projects.html"
+                        class="rounded-full border border-white/60 px-8 py-4 font-semibold text-white transition hover:bg-white/10"
+                    >
+                        프로젝트 보기
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer
+        class="border-t border-slate-800 bg-slate-950 px-4 py-8 text-center"
+    >
+        <p class="text-sm text-slate-500">
+            © <span id="current-year"></span> Jung Hyunsoo.
+            All rights reserved.
+        </p>
+    </footer>
+
+    <!-- 공통 네비게이션 -->
+    <script src="navigation.js"></script>
+
+    <!-- About 페이지 애니메이션 -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const fadeElements =
+                document.querySelectorAll(".fade-in");
+
+            if ("IntersectionObserver" in window) {
+                const observer = new IntersectionObserver(
+                    function (entries, currentObserver) {
+                        entries.forEach(function (entry) {
+                            if (entry.isIntersecting) {
+                                entry.target.classList.add("visible");
+                                currentObserver.unobserve(entry.target);
+                            }
+                        });
+                    },
+                    {
+                        threshold: 0.12
+                    }
+                );
+
+                fadeElements.forEach(function (element) {
+                    observer.observe(element);
+                });
+            } else {
+                fadeElements.forEach(function (element) {
+                    element.classList.add("visible");
+                });
+            }
+
+            const yearElement =
+                document.getElementById("current-year");
+
+            if (yearElement) {
+                yearElement.textContent =
+                    new Date().getFullYear();
+            }
+        });
+    </script>
+</body>
+</html>
