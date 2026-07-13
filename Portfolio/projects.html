@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Projects | 정현수 포트폴리오</title>
+
+    <!-- 공통 CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="antialiased">
+
+    <!-- navigation.html이 들어갈 위치 -->
+    <div id="navigation-container"></div>
+
+    <main>
+        <!-- Projects 상단 -->
+        <section
+            class="projects-hero relative overflow-hidden px-4 py-24 md:py-32"
+        >
+            <div
+                class="projects-decoration projects-decoration-left"
+                aria-hidden="true"
+            ></div>
+
+            <div
+                class="projects-decoration projects-decoration-right"
+                aria-hidden="true"
+            ></div>
+
+            <div
+                class="fade-in relative z-10 mx-auto max-w-5xl text-center"
+            >
+                <p
+                    class="mb-4 font-semibold tracking-[0.25em] text-sky-600"
+                >
+                    MY PROJECTS
+                </p>
+
+                <h1
+                    class="mb-6 text-4xl font-bold tracking-tight text-slate-800 md:text-6xl"
+                >
+                    경험으로 배운 프로젝트
+                </h1>
+
+                <p
+                    class="mx-auto max-w-3xl text-lg leading-8 text-slate-600 md:text-xl"
+                >
+                    Android 애플리케이션과 Unity 게임 프로젝트를 통해
+                    사용자 화면 구현, 기능 개발, 협업과 문제 해결을
+                    경험했습니다.
+                </p>
+            </div>
+        </section>
+
+        <!-- 대표 프로젝트 -->
+        <section class="bg-white px-4 py-24">
+            <div class="mx-auto max-w-6xl">
+
+                <div class="fade-in mb-16 text-center">
+                    <p
+                        class="mb-3 font-semibold tracking-widest text-sky-500"
+                    >
+                        FEATURED PROJECTS
+                    </p>
+
+                    <h2
+                        class="text-3xl font-bold text-slate-800 md:text-5xl"
+                    >
+                        주요 프로젝트
+                    </h2>
+
+                    <span class="projects-title-line"></span>
+                </div>
+
+                <div class="grid gap-8 md:grid-cols-2">
+
+                    <!-- 프로젝트 1 -->
+                    <article
+                        class="projects-card fade-in overflow-hidden rounded-3xl border border-slate-100 bg-slate-50"
+                    >
+                        <div
+                            class="projects-card-image projects-android-image"
+                        >
+                            <span aria-hidden="true">📱</span>
+                        </div>
+
+                        <div class="p-8 md:p-10">
+                            <div class="mb-5 flex flex-wrap gap-2">
+                                <span class="projects-tag projects-tag-blue">
+                                    Android
+                                </span>
+
+                                <span class="projects-tag projects-tag-blue">
+                                    Kotlin
+                                </span>
+
+                                <span class="projects-tag projects-tag-blue">
+                                    REST API
+                                </span>
+                            </div>
+
+                            <p
+                                class="mb-2 text-sm font-bold tracking-widest text-sky-500"
+                            >
+                                MOBILE APPLICATION
+                            </p>
+
+                            <h3
+                                class="mb-4 text-2xl font-bold text-slate-800"
+                            >
+                                Android 애플리케이션 프로젝트
+                            </h3>
+
+                            <p class="mb-7 leading-8 text-slate-600">
+                                사용자에게 보이는 화면을 구성하고,
+                                RecyclerView를 활용한 목록 관리와 화면 전환,
+                                카메라 및 갤러리 기능, 서버 통신 등을 구현한
+                                모바일 애플리케이션 프로젝트입니다.
+                            </p>
+
+                            <div class="mb-7">
+                                <h4
+                                    class="mb-3 font-bold text-slate-800"
+                                >
+                                    주요 경험
+                                </h4>
+
+                                <ul
+                                    class="space-y-3 leading-7 text-slate-600"
+                                >
+                                    <li class="projects-list-item">
+                                        사용자 화면 및 UI 기능 구현
+                                    </li>
+
+                                    <li class="projects-list-item">
+                                        RecyclerView 목록 관리
+                                    </li>
+
+                                    <li class="projects-list-item">
+                                        카메라와 갤러리 이미지 연동
+                                    </li>
+
+                                    <li class="projects-list-item">
+                                        REST API 기반 서버 통신
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="projects-learned-box">
+                                <span class="projects-learned-label">
+                                    배운 점
+                                </span>
+
+                                <p>
+                                    사용자가 직접 이용하는 화면을 구현하면서
+                                    기능뿐 아니라 사용 흐름과 편의성도 중요하다는
+                                    점을 배웠습니다.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 프로젝트 2 -->
+                    <article
+                        class="projects-card fade-in overflow-hidden rounded-3xl border border-slate-100 bg-slate-50"
+                    >
+                        <div
+                            class="projects-card-image projects-unity-image"
+                        >
+                            <span aria-hidden="true">🎮</span>
+                        </div>
+
+                        <div class="p-8 md:p-10">
+                            <div class="mb-5 flex flex-wrap gap-2">
+                                <span class="projects-tag projects-tag-purple">
+                                    Unity
+                                </span>
+
+                                <span class="projects-tag projects-tag-purple">
+                                    C#
+                                </span>
+
+                                <span class="projects-tag projects-tag-purple">
+                                    Team Project
+                                </span>
+                            </div>
+
+                            <p
+                                class="mb-2 text-sm font-bold tracking-widest text-purple-500"
+                            >
+                                CAPSTONE PROJECT
+                            </p>
+
+                            <h3
+                                class="mb-4 text-2xl font-bold text-slate-800"
+                            >
+                                Unity 2D 게임 프로젝트
+                            </h3>
+
+                            <p class="mb-7 leading-8 text-slate-600">
+                                캡스톤 프로젝트에서 게임 프로그래밍 파트를
+                                담당하여 캐릭터 조작, 게임 규칙, 스테이지 진행과
+                                사용자 상호작용 기능을 구현했습니다.
+                            </p>
+
+                            <div class="mb-7">
+                                <h4
+                                    class="mb-3 font-bold text-slate-800"
+                                >
+                                    주요 경험
+                                </h4>
+
+                                <ul
+                                    class="space-y-3 leading-7 text-slate-600"
+                                >
+                                    <li class="projects-list-item">
+                                        캐릭터 이동 및 상호작용 구현
+                                    </li>
+
+                                    <li class="projects-list-item">
+                                        게임 진행 로직 개발
+                                    </li>
+
+                                    <li class="projects-list-item">
+                                        기획 및 디자인 파트와 협업
+                                    </li>
+
+                                    <li class="projects-list-item">
+                                        캡스톤 프로젝트 우수상 수상
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div
+                                class="projects-learned-box projects-learned-purple"
+                            >
+                                <span
+                                    class="projects-learned-label projects-learned-label-purple"
+                                >
+                                    배운 점
+                                </span>
+
+                                <p>
+                                    각자 맡은 기능을 구현하는 것뿐 아니라,
+                                    팀원들과 진행 상황을 공유하고 결과물을
+                                    하나로 연결하는 과정이 중요하다는 점을
+                                    배웠습니다.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 추가 프로젝트 경험 -->
+        <section class="bg-slate-50 px-4 py-24">
+            <div class="mx-auto max-w-6xl">
+
+                <div class="fade-in mb-16 text-center">
+                    <p
+                        class="mb-3 font-semibold tracking-widest text-sky-500"
+                    >
+                        MORE EXPERIENCE
+                    </p>
+
+                    <h2
+                        class="text-3xl font-bold text-slate-800 md:text-5xl"
+                    >
+                        추가 개발 경험
+                    </h2>
+
+                    <span class="projects-title-line"></span>
+                </div>
+
+                <div class="grid gap-7 md:grid-cols-2">
+
+                    <!-- 주차장 앱 -->
+                    <article
+                        class="projects-small-card fade-in rounded-3xl border border-slate-100 bg-white p-8"
+                    >
+                        <div
+                            class="mb-6 flex items-start justify-between"
+                        >
+                            <div
+                                class="flex h-16 w-16 items-center justify-center rounded-2xl bg-cyan-100 text-3xl"
+                            >
+                                🅿️
+                            </div>
+
+                            <span
+                                class="text-sm font-bold tracking-widest text-cyan-500"
+                            >
+                                ANDROID
+                            </span>
+                        </div>
+
+                        <h3
+                            class="mb-4 text-2xl font-bold text-slate-800"
+                        >
+                            Kotlin 주차장 애플리케이션
+                        </h3>
+
+                        <p class="mb-6 leading-8 text-slate-600">
+                            주차장 정보를 사용자에게 제공하는 모바일
+                            애플리케이션을 개발하며 Kotlin 기반 Android
+                            개발 구조를 경험했습니다.
+                        </p>
+
+                        <div class="flex flex-wrap gap-2">
+                            <span class="projects-tag projects-tag-cyan">
+                                Kotlin
+                            </span>
+
+                            <span class="projects-tag projects-tag-cyan">
+                                Android Studio
+                            </span>
+
+                            <span class="projects-tag projects-tag-cyan">
+                                UI
+                            </span>
+                        </div>
+                    </article>
+
+                    <!-- 개인 게임 -->
+                    <article
+                        class="projects-small-card fade-in rounded-3xl border border-slate-100 bg-white p-8"
+                    >
+                        <div
+                            class="mb-6 flex items-start justify-between"
+                        >
+                            <div
+                                class="flex h-16 w-16 items-center justify-center rounded-2xl bg-orange-100 text-3xl"
+                            >
+                                🧩
+                            </div>
+
+                            <span
+                                class="text-sm font-bold tracking-widest text-orange-500"
+                            >
+                                PERSONAL
+                            </span>
+                        </div>
+
+                        <h3
+                            class="mb-4 text-2xl font-bold text-slate-800"
+                        >
+                            Unity 퍼즐 게임
+                        </h3>
+
+                        <p class="mb-6 leading-8 text-slate-600">
+                            개인 프로젝트로 퍼즐 게임의 규칙과 사용자 입력,
+                            오브젝트 상호작용을 구현하며 게임 로직 설계 능력을
+                            연습했습니다.
+                        </p>
+
+                        <div class="flex flex-wrap gap-2">
+                            <span class="projects-tag projects-tag-orange">
+                                Unity
+                            </span>
+
+                            <span class="projects-tag projects-tag-orange">
+                                C#
+                            </span>
+
+                            <span class="projects-tag projects-tag-orange">
+                                Game Logic
+                            </span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 프로젝트 진행 방식 -->
+        <section class="bg-white px-4 py-24">
+            <div class="mx-auto max-w-6xl">
+
+                <div class="fade-in mb-16 text-center">
+                    <p
+                        class="mb-3 font-semibold tracking-widest text-sky-500"
+                    >
+                        DEVELOPMENT PROCESS
+                    </p>
+
+                    <h2
+                        class="text-3xl font-bold text-slate-800 md:text-5xl"
+                    >
+                        프로젝트를 진행하는 방식
+                    </h2>
+
+                    <span class="projects-title-line"></span>
+                </div>
+
+                <div class="grid gap-6 md:grid-cols-4">
+
+                    <article class="projects-process-card fade-in">
+                        <div class="projects-process-number">
+                            1
+                        </div>
+
+                        <h3
+                            class="mb-3 text-xl font-bold text-slate-800"
+                        >
+                            요구사항 파악
+                        </h3>
+
+                        <p class="leading-7 text-slate-600">
+                            필요한 기능과 사용자가 원하는 결과를 먼저
+                            정리합니다.
+                        </p>
+                    </article>
+
+                    <article class="projects-process-card fade-in">
+                        <div class="projects-process-number">
+                            2
+                        </div>
+
+                        <h3
+                            class="mb-3 text-xl font-bold text-slate-800"
+                        >
+                            기능 분리
+                        </h3>
+
+                        <p class="leading-7 text-slate-600">
+                            화면, 데이터, 입력과 처리 로직을 작은 단위로
+                            나눕니다.
+                        </p>
+                    </article>
+
+                    <article class="projects-process-card fade-in">
+                        <div class="projects-process-number">
+                            3
+                        </div>
+
+                        <h3
+                            class="mb-3 text-xl font-bold text-slate-800"
+                        >
+                            구현과 테스트
+                        </h3>
+
+                        <p class="leading-7 text-slate-600">
+                            기능을 직접 구현하고 다양한 입력을 통해
+                            정상 작동 여부를 확인합니다.
+                        </p>
+                    </article>
+
+                    <article class="projects-process-card fade-in">
+                        <div class="projects-process-number">
+                            4
+                        </div>
+
+                        <h3
+                            class="mb-3 text-xl font-bold text-slate-800"
+                        >
+                            개선과 기록
+                        </h3>
+
+                        <p class="leading-7 text-slate-600">
+                            문제와 해결 과정을 정리하고 다음 개발에
+                            활용합니다.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 앞으로 만들고 싶은 프로젝트 -->
+        <section class="bg-slate-50 px-4 py-24">
+            <div
+                class="mx-auto grid max-w-6xl items-center gap-14 md:grid-cols-2"
+            >
+                <div class="fade-in">
+                    <p
+                        class="mb-3 font-semibold tracking-widest text-sky-500"
+                    >
+                        NEXT PROJECT
+                    </p>
+
+                    <h2
+                        class="mb-6 text-3xl font-bold leading-snug text-slate-800 md:text-4xl"
+                    >
+                        다음에는 데이터와 서버까지<br>
+                        직접 연결하고 싶습니다
+                    </h2>
+
+                    <p class="leading-8 text-slate-600">
+                        지금까지 사용자 화면과 기능 구현을 중심으로
+                        프로젝트를 경험했습니다. 앞으로는 데이터베이스 설계,
+                        백엔드 API 개발, 데이터 처리까지 직접 담당하는
+                        프로젝트를 수행하고 싶습니다.
+                    </p>
+                </div>
+
+                <div class="fade-in grid gap-4 sm:grid-cols-2">
+                    <div class="projects-next-card">
+                        <span class="text-3xl">🗄️</span>
+
+                        <div>
+                            <h3 class="font-bold text-slate-800">
+                                Database
+                            </h3>
+
+                            <p class="mt-1 text-sm leading-6 text-slate-500">
+                                데이터 구조와 관계를 고려한 설계
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="projects-next-card">
+                        <span class="text-3xl">⚙️</span>
+
+                        <div>
+                            <h3 class="font-bold text-slate-800">
+                                Backend API
+                            </h3>
+
+                            <p class="mt-1 text-sm leading-6 text-slate-500">
+                                클라이언트와 데이터를 연결하는 서버
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="projects-next-card">
+                        <span class="text-3xl">📊</span>
+
+                        <div>
+                            <h3 class="font-bold text-slate-800">
+                                Data Processing
+                            </h3>
+
+                            <p class="mt-1 text-sm leading-6 text-slate-500">
+                                수집한 데이터를 서비스에 활용
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="projects-next-card">
+                        <span class="text-3xl">🔗</span>
+
+                        <div>
+                            <h3 class="font-bold text-slate-800">
+                                Full Stack
+                            </h3>
+
+                            <p class="mt-1 text-sm leading-6 text-slate-500">
+                                화면부터 서버까지 전체 흐름 이해
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 하단 이동 영역 -->
+        <section
+            class="projects-goal-section px-4 py-24 text-white"
+        >
+            <div class="fade-in mx-auto max-w-4xl text-center">
+                <p
+                    class="mb-4 font-semibold tracking-[0.25em] text-sky-100"
+                >
+                    KEEP BUILDING
+                </p>
+
+                <h2
+                    class="mb-7 text-3xl font-bold leading-tight md:text-5xl"
+                >
+                    경험을 쌓을수록<br>
+                    더 넓게 이해하는 개발자
+                </h2>
+
+                <p
+                    class="mx-auto mb-10 max-w-2xl text-lg leading-8 text-sky-100"
+                >
+                    기존 프로젝트에서 얻은 경험을 기반으로 데이터와
+                    백엔드까지 개발 영역을 확장하고 있습니다.
+                </p>
+
+                <div
+                    class="flex flex-col justify-center gap-4 sm:flex-row"
+                >
+                    <a
+                        href="strengths.html"
+                        class="rounded-full bg-white px-8 py-4 font-semibold text-sky-700 transition hover:-translate-y-1 hover:shadow-xl"
+                    >
+                        저의 강점 보기
+                    </a>
+
+                    <a
+                        href="contact.html"
+                        class="rounded-full border border-white/60 px-8 py-4 font-semibold text-white transition hover:bg-white/10"
+                    >
+                        Contact
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer
+        class="border-t border-slate-800 bg-slate-950 px-4 py-8 text-center"
+    >
+        <p class="text-sm text-slate-500">
+            © <span id="current-year"></span> Jung Hyunsoo.
+            All rights reserved.
+        </p>
+    </footer>
+
+    <!-- 공통 네비게이션 -->
+    <script src="navigation.js"></script>
+
+    <!-- Projects 페이지 애니메이션 -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const fadeElements =
+                document.querySelectorAll(".fade-in");
+
+            if ("IntersectionObserver" in window) {
+                const observer = new IntersectionObserver(
+                    function (entries, currentObserver) {
+                        entries.forEach(function (entry) {
+                            if (entry.isIntersecting) {
+                                entry.target.classList.add("visible");
+                                currentObserver.unobserve(entry.target);
+                            }
+                        });
+                    },
+                    {
+                        threshold: 0.12
+                    }
+                );
+
+                fadeElements.forEach(function (element) {
+                    observer.observe(element);
+                });
+            } else {
+                fadeElements.forEach(function (element) {
+                    element.classList.add("visible");
+                });
+            }
+
+            const yearElement =
+                document.getElementById("current-year");
+
+            if (yearElement) {
+                yearElement.textContent =
+                    new Date().getFullYear();
+            }
+        });
+    </script>
+</body>
+</html>
