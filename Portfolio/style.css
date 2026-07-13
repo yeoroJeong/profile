@@ -920,3 +920,286 @@ body {
         font-size: 4rem;
     }
 }
+/* ========================================
+   Contact Page
+======================================== */
+
+.contact-hero {
+    background:
+        radial-gradient(
+            circle at 18% 25%,
+            rgba(255, 255, 255, 0.95) 0,
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 85% 75%,
+            rgba(56, 189, 248, 0.2) 0,
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #f0f9ff 0%,
+            #dbeafe 100%
+        );
+}
+
+.contact-decoration {
+    position: absolute;
+    border-radius: 9999px;
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+.contact-decoration-left {
+    top: 2rem;
+    left: -5rem;
+    width: 17rem;
+    height: 17rem;
+}
+
+.contact-decoration-right {
+    right: -7rem;
+    bottom: -6rem;
+    width: 22rem;
+    height: 22rem;
+}
+
+.contact-title-line {
+    display: block;
+    width: 3rem;
+    height: 4px;
+    margin: 1rem auto 0;
+    border-radius: 9999px;
+    background-color: #38bdf8;
+}
+
+/* 연락 정보 */
+.contact-info-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    padding: 1.25rem;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 1.25rem;
+    background-color: #f8fafc;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        background-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.contact-info-card:hover {
+    transform: translateX(6px);
+    border-color: #7dd3fc;
+    background-color: #f0f9ff;
+    box-shadow: 0 12px 30px rgba(2, 132, 199, 0.07);
+}
+
+.contact-info-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 3.5rem;
+    height: 3.5rem;
+
+    border-radius: 1rem;
+    background-color: #e0f2fe;
+    font-size: 1.5rem;
+}
+
+/* 현재 상태 */
+.contact-status-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+
+    padding: 1.4rem;
+
+    border: 1px solid #bbf7d0;
+    border-radius: 1.25rem;
+    background-color: #f0fdf4;
+}
+
+.contact-status-dot {
+    display: block;
+    flex-shrink: 0;
+
+    width: 0.75rem;
+    height: 0.75rem;
+    margin-top: 0.35rem;
+
+    border-radius: 9999px;
+    background-color: #22c55e;
+
+    box-shadow: 0 0 0 5px rgba(34, 197, 94, 0.13);
+}
+
+/* 문의 폼 */
+.contact-form-card {
+    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.06);
+}
+
+.contact-form-label {
+    display: block;
+    margin-bottom: 0.6rem;
+
+    color: #334155;
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+.contact-form-input {
+    display: block;
+    width: 100%;
+
+    padding: 0.95rem 1rem;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 0.9rem;
+    outline: none;
+
+    color: #334155;
+    background-color: #ffffff;
+
+    font-family: inherit;
+    font-size: 1rem;
+
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        background-color 0.25s ease;
+}
+
+.contact-form-input::placeholder {
+    color: #94a3b8;
+}
+
+.contact-form-input:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.15);
+}
+
+.contact-form-textarea {
+    min-height: 11rem;
+    resize: vertical;
+}
+
+.contact-submit-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.7rem;
+
+    width: 100%;
+    padding: 1rem 1.5rem;
+
+    border: none;
+    border-radius: 0.9rem;
+    cursor: pointer;
+
+    color: #ffffff;
+    background: linear-gradient(135deg, #38bdf8, #2563eb);
+
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        opacity 0.3s ease;
+}
+
+.contact-submit-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 28px rgba(37, 99, 235, 0.22);
+}
+
+.contact-submit-button:active {
+    transform: translateY(0);
+}
+
+.contact-message-success {
+    color: #166534;
+    background-color: #dcfce7;
+}
+
+.contact-message-error {
+    color: #b91c1c;
+    background-color: #fee2e2;
+}
+
+/* 연락 가능 분야 */
+.contact-interest-card {
+    padding: 2rem;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 1.5rem;
+    background-color: #ffffff;
+
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.contact-interest-card:hover {
+    transform: translateY(-7px);
+    border-color: #7dd3fc;
+    box-shadow: 0 18px 40px rgba(2, 132, 199, 0.08);
+}
+
+.contact-interest-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 4rem;
+    height: 4rem;
+    margin-bottom: 1.5rem;
+
+    border-radius: 1.25rem;
+    background-color: #e0f2fe;
+    font-size: 1.8rem;
+}
+
+/* 하단 영역 */
+.contact-goal-section {
+    background:
+        radial-gradient(
+            circle at 18% 25%,
+            rgba(255, 255, 255, 0.13) 0,
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 85% 75%,
+            rgba(255, 255, 255, 0.1) 0,
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #0284c7 0%,
+            #2563eb 100%
+        );
+}
+
+@media (max-width: 768px) {
+    .contact-decoration-left {
+        width: 12rem;
+        height: 12rem;
+    }
+
+    .contact-decoration-right {
+        width: 15rem;
+        height: 15rem;
+    }
+
+    .contact-info-card:hover {
+        transform: translateY(-4px);
+    }
+}
