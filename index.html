@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>정현수 포트폴리오 - SSAFY 16기</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>document.documentElement.classList.add('js');</script>
+
+    <style>
+        :root {
+            --primary-color: #38bdf8;
+            --primary-dark: #0284c7;
+            --primary-light: #e0f2fe;
+            --text-dark: #334155;
+            --bg-light: #f8fafc;
+        }
+
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            margin: 0;
+            font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: var(--primary-color); border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--primary-dark); }
+
+        .fade-in { opacity: 1; transform: translateY(0); }
+        .js .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .js .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+        .hero-section {
+            position: relative;
+            overflow: hidden;
+            background:
+                radial-gradient(circle at 15% 20%, rgba(255,255,255,.9) 0, transparent 25%),
+                radial-gradient(circle at 85% 80%, rgba(56,189,248,.25) 0, transparent 30%),
+                linear-gradient(135deg, #f0f9ff 0%, #bae6fd 100%);
+        }
+
+        .hero-decoration {
+            position: absolute;
+            border-radius: 9999px;
+            background: rgba(255, 255, 255, 0.35);
+        }
+
+        .strength-card,
+        .project-card {
+            transition: transform .4s ease, box-shadow .4s ease, border-color .4s ease;
+        }
+
+        .strength-card:hover,
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(2, 132, 199, .1);
+            border-color: rgba(56, 189, 248, .45);
+        }
+
+        .btn-primary {
+            color: white;
+            background-color: var(--primary-color);
+            transition: background-color .3s ease, transform .3s ease, box-shadow .3s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(2, 132, 199, .2);
+        }
+
+        .keyword {
+            display: inline-flex;
+            align-items: center;
+            padding: .5rem 1rem;
+            border: 1px solid #bae6fd;
+            border-radius: 9999px;
+            color: #0369a1;
+            background-color: #f0f9ff;
+            font-size: .9rem;
+            font-weight: 600;
+        }
+
+        .section-title-line {
+            display: block;
+            width: 3rem;
+            height: 4px;
+            margin: 1rem auto 0;
+            border-radius: 9999px;
+            background-color: var(--primary-color);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav id="navbar" class="fixed top-0 left-0 z-50 w-full border-b border-sky-100 bg-white/85 backdrop-blur-md">
+        <div class="mx-auto flex h-20 max-w-6xl items-center justify-between px-4">
+            <button type="button" onclick="scrollToSection('home')" class="text-2xl font-bold tracking-tighter text-sky-600" aria-label="홈으로 이동">
+                JHS<span class="text-sky-400">.</span>
+            </button>
+
+            <div class="hidden space-x-10 md:flex">
+                <button type="button" onclick="scrollToSection('home')" class="font-medium text-slate-600 transition hover:text-sky-500">Home</button>
+                <button type="button" onclick="scrollToSection('about')" class="font-medium text-slate-600 transition hover:text-sky-500">About</button>
+                <button type="button" onclick="scrollToSection('strengths')" class="font-medium text-slate-600 transition hover:text-sky-500">Strengths</button>
+                <button type="button" onclick="scrollToSection('projects')" class="font-medium text-slate-600 transition hover:text-sky-500">Projects</button>
+                <button type="button" onclick="scrollToSection('contact')" class="font-medium text-slate-600 transition hover:text-sky-500">Contact</button>
+            </div>
+
+            <button id="menuButton" type="button" class="rounded-lg border border-sky-100 p-2 text-sky-600 md:hidden" aria-label="모바일 메뉴 열기" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobileMenu" class="hidden border-t border-sky-100 bg-white px-4 py-4 md:hidden">
+            <div class="flex flex-col gap-3">
+                <button type="button" onclick="moveFromMobileMenu('home')" class="rounded-lg px-4 py-2 text-left text-slate-600 hover:bg-sky-50 hover:text-sky-600">Home</button>
+                <button type="button" onclick="moveFromMobileMenu('about')" class="rounded-lg px-4 py-2 text-left text-slate-600 hover:bg-sky-50 hover:text-sky-600">About</button>
+                <button type="button" onclick="moveFromMobileMenu('strengths')" class="rounded-lg px-4 py-2 text-left text-slate-600 hover:bg-sky-50 hover:text-sky-600">Strengths</button>
+                <button type="button" onclick="moveFromMobileMenu('projects')" class="rounded-lg px-4 py-2 text-left text-slate-600 hover:bg-sky-50 hover:text-sky-600">Projects</button>
+                <button type="button" onclick="moveFromMobileMenu('contact')" class="rounded-lg px-4 py-2 text-left text-slate-600 hover:bg-sky-50 hover:text-sky-600">Contact</button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section flex min-h-screen items-center justify-center pt-20">
+        <div class="hero-decoration -left-20 top-32 h-64 w-64" aria-hidden="true"></div>
+        <div class="hero-decoration -right-24 bottom-20 h-80 w-80" aria-hidden="true"></div>
+
+        <div class="fade-in z-10 mx-auto w-full max-w-4xl px-4 text-center">
+            <div class="relative mx-auto mb-10 flex h-48 w-48 items-center justify-center rounded-full bg-white p-2 shadow-xl">
+                <div class="h-full w-full overflow-hidden rounded-full bg-sky-100">
+                    <img src="my_profile.png" alt="정현수 프로필 이미지" class="h-full w-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="hidden h-full w-full items-center justify-center bg-gradient-to-br from-sky-300 to-blue-500 text-5xl font-bold text-white">JHS</div>
+                </div>
+                <div class="absolute bottom-2 right-2 flex h-11 w-11 items-center justify-center rounded-full border-4 border-white bg-sky-400 text-xl" aria-label="개발자">💻</div>
+            </div>
+
+            <p class="mb-4 font-semibold tracking-widest text-sky-600">SSAFY 16기 · DATA TRACK</p>
+
+            <h1 class="mb-6 text-4xl font-bold tracking-tight text-slate-800 md:text-7xl">
+                안녕하세요,
+                <span class="bg-gradient-to-r from-sky-400 to-blue-600 bg-clip-text text-transparent">정현수</span>입니다.
+            </h1>
+
+            <p class="mx-auto mb-12 max-w-2xl text-lg font-light leading-relaxed text-slate-600 md:text-2xl">
+                프론트엔드 경험을 바탕으로<br>
+                데이터와 백엔드까지 이해하는<br class="md:hidden">
+                풀스택 개발자를 꿈꾸고 있습니다.
+            </p>
+
+            <div class="flex flex-col justify-center gap-4 sm:flex-row">
+                <button type="button" onclick="scrollToSection('about')" class="btn-primary rounded-full px-8 py-4 text-lg font-semibold">더 알아보기</button>
+                <button type="button" onclick="scrollToSection('projects')" class="rounded-full border-2 border-sky-400 bg-white/70 px-8 py-4 text-lg font-semibold text-sky-600 transition hover:bg-sky-50">프로젝트 보기</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="bg-white px-4 py-28">
+        <div class="mx-auto max-w-6xl">
+            <div class="fade-in mb-16 text-center">
+                <p class="mb-3 font-semibold tracking-widest text-sky-500">ABOUT ME</p>
+                <h2 class="text-3xl font-bold text-slate-800 md:text-5xl">저를 소개합니다</h2>
+                <span class="section-title-line"></span>
+            </div>
+
+            <div class="grid items-center gap-12 md:grid-cols-2">
+                <div class="fade-in rounded-3xl bg-sky-50 p-8 md:p-12">
+                    <div class="mb-8 flex items-center gap-4">
+                        <div class="flex h-16 w-16 items-center justify-center rounded-2xl bg-sky-400 text-3xl text-white">👨‍💻</div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-800">정현수</h3>
+                            <p class="text-slate-500">SSAFY 16기 데이터 트랙</p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-5 text-slate-600">
+                        <div class="flex gap-4"><span class="w-24 shrink-0 font-semibold text-sky-600">전공</span><span>컴퓨터공학</span></div>
+                        <div class="flex gap-4"><span class="w-24 shrink-0 font-semibold text-sky-600">관심 분야</span><span>백엔드, 데이터, 안드로이드</span></div>
+                        <div class="flex gap-4"><span class="w-24 shrink-0 font-semibold text-sky-600">성향</span><span>새로운 기술을 직접 시도하며 배우는 개발자</span></div>
+                        <div class="flex gap-4"><span class="w-24 shrink-0 font-semibold text-sky-600">목표</span><span>서비스 전체 흐름을 이해하는 풀스택 개발자</span></div>
+                    </div>
+                </div>
+
+                <div class="fade-in">
+                    <h3 class="mb-6 text-2xl font-bold leading-snug text-slate-800 md:text-3xl">
+                        화면을 구현하는 경험에서 시작해<br>
+                        데이터의 흐름까지 이해하고 싶습니다.
+                    </h3>
+
+                    <div class="space-y-5 leading-8 text-slate-600">
+                        <p>대학에서 안드로이드 애플리케이션과 Unity 게임 프로젝트를 수행하며 사용자가 직접 마주하는 화면과 기능을 구현해 왔습니다.</p>
+                        <p>프로젝트를 반복할수록 서비스의 완성도는 화면뿐 아니라 데이터를 어떻게 저장하고 처리하며 활용하는지에 따라 달라진다는 점을 느꼈습니다.</p>
+                        <p>현재는 SSAFY 데이터 트랙에서 알고리즘, 데이터베이스, 백엔드 기술을 체계적으로 학습하며 부족했던 기본기를 채우고 있습니다.</p>
+                    </div>
+
+                    <div class="mt-8 flex flex-wrap gap-3">
+                        <span class="keyword">Android</span>
+                        <span class="keyword">Kotlin</span>
+                        <span class="keyword">Python</span>
+                        <span class="keyword">Java</span>
+                        <span class="keyword">C++</span>
+                        <span class="keyword">MySQL</span>
+                        <span class="keyword">Git</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="strengths" class="bg-slate-50 px-4 py-28">
+        <div class="mx-auto max-w-6xl">
+            <div class="fade-in mb-16 text-center">
+                <p class="mb-3 font-semibold tracking-widest text-sky-500">STRENGTHS</p>
+                <h2 class="text-3xl font-bold text-slate-800 md:text-5xl">저의 강점</h2>
+                <span class="section-title-line"></span>
+            </div>
+
+            <div class="grid gap-6 md:grid-cols-3">
+                <article class="strength-card fade-in rounded-3xl border border-sky-100 bg-white p-8">
+                    <div class="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-sky-100 text-3xl">🚀</div>
+                    <h3 class="mb-4 text-xl font-bold text-slate-800">직접 부딪치며 배우는 실행력</h3>
+                    <p class="leading-7 text-slate-600">새로운 기술을 완벽히 알 때까지 기다리기보다 직접 프로젝트에 적용하고, 발생한 문제를 해결하며 학습합니다.</p>
+                </article>
+
+                <article class="strength-card fade-in rounded-3xl border border-sky-100 bg-white p-8">
+                    <div class="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-sky-100 text-3xl">🤝</div>
+                    <h3 class="mb-4 text-xl font-bold text-slate-800">협업과 소통</h3>
+                    <p class="leading-7 text-slate-600">프로젝트의 목표와 현재 상황을 팀원과 공유하며, 서로 다른 의견을 하나의 결과로 연결하는 과정을 중요하게 생각합니다.</p>
+                </article>
+
+                <article class="strength-card fade-in rounded-3xl border border-sky-100 bg-white p-8">
+                    <div class="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-sky-100 text-3xl">📈</div>
+                    <h3 class="mb-4 text-xl font-bold text-slate-800">부족함을 성장 동력으로</h3>
+                    <p class="leading-7 text-slate-600">부족한 부분을 숨기기보다 구체적으로 파악하고, 학습 계획과 반복 실습을 통해 실력을 쌓아가는 개발자입니다.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="bg-white px-4 py-28">
+        <div class="mx-auto max-w-6xl">
+            <div class="fade-in mb-16 text-center">
+                <p class="mb-3 font-semibold tracking-widest text-sky-500">PROJECTS</p>
+                <h2 class="text-3xl font-bold text-slate-800 md:text-5xl">프로젝트 경험</h2>
+                <span class="section-title-line"></span>
+            </div>
+
+            <div class="grid gap-8 md:grid-cols-2">
+                <article class="project-card fade-in overflow-hidden rounded-3xl border border-slate-100 bg-slate-50">
+                    <div class="flex h-52 items-center justify-center bg-gradient-to-br from-sky-300 to-blue-500 text-7xl">📱</div>
+                    <div class="p-8">
+                        <div class="mb-4 flex flex-wrap gap-2">
+                            <span class="rounded-full bg-sky-100 px-3 py-1 text-sm font-semibold text-sky-700">Android</span>
+                            <span class="rounded-full bg-sky-100 px-3 py-1 text-sm font-semibold text-sky-700">Kotlin</span>
+                        </div>
+                        <h3 class="mb-3 text-2xl font-bold text-slate-800">안드로이드 애플리케이션</h3>
+                        <p class="mb-6 leading-7 text-slate-600">사용자 화면 구현, RecyclerView, 화면 전환, 카메라 및 갤러리 연동, 서버 통신 등을 경험한 모바일 애플리케이션 프로젝트입니다.</p>
+                        <ul class="space-y-2 text-sm text-slate-500">
+                            <li>• 사용자 중심 UI 화면 구현</li>
+                            <li>• REST API 연동 경험</li>
+                            <li>• 팀 프로젝트 협업 경험</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="project-card fade-in overflow-hidden rounded-3xl border border-slate-100 bg-slate-50">
+                    <div class="flex h-52 items-center justify-center bg-gradient-to-br from-indigo-300 to-purple-500 text-7xl">🎮</div>
+                    <div class="p-8">
+                        <div class="mb-4 flex flex-wrap gap-2">
+                            <span class="rounded-full bg-purple-100 px-3 py-1 text-sm font-semibold text-purple-700">Unity</span>
+                            <span class="rounded-full bg-purple-100 px-3 py-1 text-sm font-semibold text-purple-700">C#</span>
+                        </div>
+                        <h3 class="mb-3 text-2xl font-bold text-slate-800">Unity 2D 게임 프로젝트</h3>
+                        <p class="mb-6 leading-7 text-slate-600">게임 프로그래밍 파트를 담당하여 캐릭터 조작, 게임 규칙, 스테이지 진행과 상호작용 기능을 구현한 캡스톤 프로젝트입니다.</p>
+                        <ul class="space-y-2 text-sm text-slate-500">
+                            <li>• 캡스톤 프로젝트 우수상</li>
+                            <li>• 게임 로직 및 사용자 상호작용 구현</li>
+                            <li>• 기획 및 디자인 파트와 협업</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-sky-600 px-4 py-24 text-white">
+        <div class="fade-in mx-auto max-w-4xl text-center">
+            <p class="mb-4 font-semibold tracking-widest text-sky-100">MY GOAL</p>
+            <h2 class="mb-8 text-3xl font-bold leading-tight md:text-5xl">사용자와 데이터,<br>서비스 전체를 연결하는 개발자</h2>
+            <p class="mx-auto max-w-2xl text-lg leading-8 text-sky-100">프론트엔드에서 쌓은 사용자 관점과 SSAFY에서 학습하는 데이터·백엔드 역량을 결합하여, 서비스의 처음부터 끝까지 이해하고 책임질 수 있는 개발자로 성장하겠습니다.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-slate-900 px-4 py-28 text-white">
+        <div class="fade-in mx-auto max-w-4xl text-center">
+            <p class="mb-3 font-semibold tracking-widest text-sky-400">CONTACT</p>
+            <h2 class="mb-6 text-3xl font-bold md:text-5xl">함께 성장하는 개발자가 되겠습니다.</h2>
+            <p class="mx-auto mb-10 max-w-2xl leading-8 text-slate-300">새로운 기술과 문제를 두려워하지 않고, 배운 내용을 꾸준히 기록하고 적용하며 성장하겠습니다.</p>
+            <button type="button" onclick="scrollToSection('home')" class="btn-primary rounded-full px-8 py-4 font-semibold">처음으로 돌아가기</button>
+        </div>
+    </section>
+
+    <footer class="border-t border-slate-800 bg-slate-950 px-4 py-8 text-center">
+        <p class="text-sm text-slate-500">© <span id="currentYear"></span> Jung Hyunsoo. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        const menuButton = document.getElementById('menuButton');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        function scrollToSection(sectionId) {
+            const element = document.getElementById(sectionId);
+            if (!element) return;
+
+            const navbarHeight = navbar ? navbar.offsetHeight : 0;
+            const targetPosition = element.getBoundingClientRect().top + window.scrollY - navbarHeight;
+
+            window.scrollTo({
+                top: targetPosition,
+                behavior: 'smooth'
+            });
+        }
+
+        function moveFromMobileMenu(sectionId) {
+            scrollToSection(sectionId);
+            mobileMenu.classList.add('hidden');
+            menuButton.setAttribute('aria-expanded', 'false');
+        }
+
+        menuButton.addEventListener('click', function () {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            mobileMenu.classList.toggle('hidden');
+            menuButton.setAttribute('aria-expanded', String(isHidden));
+        });
+
+        const fadeElements = document.querySelectorAll('.fade-in');
+
+        if ('IntersectionObserver' in window) {
+            const observer = new IntersectionObserver(function (entries, currentObserver) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        currentObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            fadeElements.forEach(function (element) {
+                observer.observe(element);
+            });
+        } else {
+            fadeElements.forEach(function (element) {
+                element.classList.add('visible');
+            });
+        }
+
+        window.addEventListener('load', function () {
+            const homeContent = document.querySelector('#home .fade-in');
+            if (homeContent) homeContent.classList.add('visible');
+        });
+
+        window.addEventListener('scroll', function () {
+            if (window.scrollY > 20) {
+                navbar.classList.add('shadow-md');
+            } else {
+                navbar.classList.remove('shadow-md');
+            }
+        });
+
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
