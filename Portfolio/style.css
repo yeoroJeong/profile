@@ -436,3 +436,202 @@ body {
             #2563eb 100%
         );
 }
+/* ========================================
+   Strengths Page
+======================================== */
+
+.strengths-hero {
+    background:
+        radial-gradient(
+            circle at 18% 25%,
+            rgba(255, 255, 255, 0.95) 0,
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 85% 75%,
+            rgba(14, 165, 233, 0.2) 0,
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #f0f9ff 0%,
+            #dbeafe 100%
+        );
+}
+
+.strengths-decoration {
+    position: absolute;
+    border-radius: 9999px;
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+.strengths-decoration-left {
+    top: 2rem;
+    left: -5rem;
+    width: 17rem;
+    height: 17rem;
+}
+
+.strengths-decoration-right {
+    right: -7rem;
+    bottom: -6rem;
+    width: 22rem;
+    height: 22rem;
+}
+
+.strengths-title-line {
+    display: block;
+    width: 3rem;
+    height: 4px;
+    margin: 1rem auto 0;
+    border-radius: 9999px;
+    background-color: #38bdf8;
+}
+
+/* 핵심 강점 카드 */
+.strengths-card {
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease,
+        background-color 0.35s ease;
+}
+
+.strengths-card:hover {
+    transform: translateY(-8px);
+    border-color: #bae6fd;
+    background-color: #ffffff;
+    box-shadow: 0 20px 45px rgba(2, 132, 199, 0.1);
+}
+
+/* 카드 내부 경험 영역 */
+.strengths-evidence {
+    padding: 1.1rem 1.2rem;
+    border-left: 4px solid #38bdf8;
+    border-radius: 0 1rem 1rem 0;
+    background-color: #ffffff;
+    color: #64748b;
+    line-height: 1.7;
+}
+
+.strengths-evidence-label {
+    display: block;
+    margin-bottom: 0.35rem;
+    color: #0284c7;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+/* 문제 해결 과정 */
+.strengths-process-card {
+    position: relative;
+    padding: 2rem 1.5rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 1.5rem;
+    background-color: #ffffff;
+    text-align: center;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.strengths-process-card:hover {
+    transform: translateY(-6px);
+    border-color: #7dd3fc;
+    box-shadow: 0 16px 35px rgba(2, 132, 199, 0.08);
+}
+
+.strengths-process-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 3rem;
+    height: 3rem;
+    margin: 0 auto 1.25rem;
+
+    border-radius: 9999px;
+    color: #ffffff;
+    background: linear-gradient(135deg, #38bdf8, #2563eb);
+
+    font-size: 1.1rem;
+    font-weight: 800;
+}
+
+/* 경험 카드 */
+.strengths-experience-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.25rem;
+
+    padding: 1.5rem;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 1.5rem;
+    background-color: #f8fafc;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        background-color 0.3s ease;
+}
+
+.strengths-experience-card:hover {
+    transform: translateX(6px);
+    border-color: #7dd3fc;
+    background-color: #f0f9ff;
+}
+
+.strengths-experience-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 3.5rem;
+    height: 3.5rem;
+
+    border-radius: 1rem;
+    background-color: #e0f2fe;
+    font-size: 1.5rem;
+}
+
+/* 하단 목표 영역 */
+.strengths-goal-section {
+    background:
+        radial-gradient(
+            circle at 18% 25%,
+            rgba(255, 255, 255, 0.13) 0,
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 85% 75%,
+            rgba(255, 255, 255, 0.1) 0,
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #0284c7 0%,
+            #2563eb 100%
+        );
+}
+
+/* 모바일 */
+@media (max-width: 768px) {
+    .strengths-decoration-left {
+        width: 12rem;
+        height: 12rem;
+    }
+
+    .strengths-decoration-right {
+        width: 15rem;
+        height: 15rem;
+    }
+
+    .strengths-experience-card:hover {
+        transform: translateY(-4px);
+    }
+}
